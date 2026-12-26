@@ -1,0 +1,1323 @@
+{
+  "environment": {
+    "node": "v24.22.3",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "platform": "linux"
+  },
+  "real": {
+    "n": 1410,
+    "cells": 553496,
+    "ordinary": 2.4715104694655152,
+    "robust": 2.4715104694655152,
+    "events": 14,
+    "score": 63.708988214017126,
+    "floor": 61.05506123525675
+  },
+  "timing": {
+    "cold": 424.989411,
+    "p95": 568.502872,
+    "median": 459.2079834999995,
+    "times": [
+      424.989411,
+      537.58035,
+      431.24402699999996,
+      365.6233769999999,
+      497.2309990000001,
+      493.10861399999976,
+      471.1892399999997,
+      403.94317,
+      423.3120600000002,
+      407.80255300000044,
+      354.5531950000004,
+      401.54190799999924,
+      497.7340299999996,
+      576.4989409999998,
+      568.502872,
+      532.0810120000006,
+      518.6926939999994,
+      447.2267269999993,
+      424.56674700000076,
+      490.33060999999907,
+      408.4733809999998
+    ]
+  },
+  "summary": {
+    "clean": {
+      "count": 40,
+      "ordinaryHits": 40,
+      "robustHits": 40,
+      "ordinaryNull": 0,
+      "robustNull": 0
+    },
+    "single": {
+      "count": 40,
+      "ordinaryHits": 1,
+      "robustHits": 40,
+      "ordinaryNull": 0,
+      "robustNull": 0
+    },
+    "double": {
+      "count": 40,
+      "ordinaryHits": 0,
+      "robustHits": 2,
+      "ordinaryNull": 0,
+      "robustNull": 0
+    },
+    "noise": {
+      "count": 8,
+      "ordinaryHits": null,
+      "robustHits": null,
+      "ordinaryNull": 0,
+      "robustNull": 0
+    },
+    "flat": {
+      "count": 1,
+      "ordinaryHits": null,
+      "robustHits": null,
+      "ordinaryNull": 1,
+      "robustNull": 1
+    },
+    "artifact": {
+      "count": 8,
+      "ordinaryHits": null,
+      "robustHits": null,
+      "ordinaryNull": 0,
+      "robustNull": 0
+    }
+  },
+  "cases": [
+    {
+      "seed": 7,
+      "kind": "clean",
+      "truth": 2.4962322177598253,
+      "ordinary": 2.4948431287643196,
+      "ordinaryScore": 30.704652674733985,
+      "robust": 2.4948431287643196,
+      "robustScore": 28.767145834117333
+    },
+    {
+      "seed": 2654435768,
+      "kind": "clean",
+      "truth": 2.527886872680392,
+      "ordinary": 2.528284198348426,
+      "ordinaryScore": 32.301693394213395,
+      "robust": 2.528284198348426,
+      "robustScore": 30.530532601285046
+    },
+    {
+      "seed": 1013904233,
+      "kind": "clean",
+      "truth": 2.5595415276009588,
+      "ordinary": 2.5576698010412042,
+      "ordinaryScore": 29.543346503075405,
+      "robust": 2.5576698010412042,
+      "robustScore": 27.738819765623518
+    },
+    {
+      "seed": 3668339994,
+      "kind": "clean",
+      "truth": 2.5911961825215255,
+      "ordinary": 2.5919798781235945,
+      "ordinaryScore": 29.882346913839996,
+      "robust": 2.5919798781235945,
+      "robustScore": 28.03030676362047
+    },
+    {
+      "seed": 2027808459,
+      "kind": "clean",
+      "truth": 2.6228508374420927,
+      "ordinary": 2.6228738153375,
+      "ordinaryScore": 29.25165255604623,
+      "robust": 2.6228738153375,
+      "robustScore": 27.350254991114273
+    },
+    {
+      "seed": 387276924,
+      "kind": "clean",
+      "truth": 2.6545054923626594,
+      "ordinary": 2.655045256453235,
+      "ordinaryScore": 30.923373632491046,
+      "robust": 2.655045256453235,
+      "robustScore": 28.9842668823202
+    },
+    {
+      "seed": 3041712685,
+      "kind": "clean",
+      "truth": 2.686160147283226,
+      "ordinary": 2.684193807970861,
+      "ordinaryScore": 30.87716245852748,
+      "robust": 2.684193807970861,
+      "robustScore": 29.032709458147867
+    },
+    {
+      "seed": 1401181150,
+      "kind": "clean",
+      "truth": 2.717814802203793,
+      "ordinary": 2.717197288251952,
+      "ordinaryScore": 29.98944471571827,
+      "robust": 2.717197288251952,
+      "robustScore": 28.08028400880341
+    },
+    {
+      "seed": 4055616911,
+      "kind": "clean",
+      "truth": 2.7494694571243596,
+      "ordinary": 2.7480916030534353,
+      "ordinaryScore": 30.61472249023946,
+      "robust": 2.7480916030534353,
+      "robustScore": 28.750459184053334
+    },
+    {
+      "seed": 2415085376,
+      "kind": "clean",
+      "truth": 2.7811241120449264,
+      "ordinary": 2.781159420289855,
+      "ordinaryScore": 31.41713975595991,
+      "robust": 2.781159420289855,
+      "robustScore": 29.389268119969366
+    },
+    {
+      "seed": 774553841,
+      "kind": "clean",
+      "truth": 2.8127787669654936,
+      "ordinary": 2.813499111900533,
+      "ordinaryScore": 29.55790332043891,
+      "robust": 2.813499111900533,
+      "robustScore": 27.572442771622043
+    },
+    {
+      "seed": 3428989602,
+      "kind": "clean",
+      "truth": 2.8444334218860603,
+      "ordinary": 2.844827586206897,
+      "ordinaryScore": 30.222542045479962,
+      "robust": 2.844827586206897,
+      "robustScore": 28.44040458721052
+    },
+    {
+      "seed": 1788458067,
+      "kind": "clean",
+      "truth": 2.876088076806627,
+      "ordinary": 2.873045015639875,
+      "ordinaryScore": 30.565155984870643,
+      "robust": 2.873045015639875,
+      "robustScore": 28.73610380442606
+    },
+    {
+      "seed": 147926532,
+      "kind": "clean",
+      "truth": 2.9077427317271938,
+      "ordinary": 2.907488986784141,
+      "ordinaryScore": 30.650370059999652,
+      "robust": 2.907488986784141,
+      "robustScore": 28.680173170269367
+    },
+    {
+      "seed": 2802362293,
+      "kind": "clean",
+      "truth": 2.9393973866477605,
+      "ordinary": 2.9391318462180593,
+      "ordinaryScore": 31.494686117600256,
+      "robust": 2.9391318462180593,
+      "robustScore": 29.605034329909547
+    },
+    {
+      "seed": 1161830758,
+      "kind": "clean",
+      "truth": 2.9710520415683277,
+      "ordinary": 2.970742685671418,
+      "ordinaryScore": 28.221914089059453,
+      "robust": 2.970742685671418,
+      "robustScore": 25.87970541280304
+    },
+    {
+      "seed": 3816266519,
+      "kind": "clean",
+      "truth": 3.0027066964888944,
+      "ordinary": 3.0014918304522853,
+      "ordinaryScore": 28.46298884595621,
+      "robust": 3.0014918304522853,
+      "robustScore": 26.5875491222002
+    },
+    {
+      "seed": 2175734984,
+      "kind": "clean",
+      "truth": 3.034361351409461,
+      "ordinary": 3.036101256112763,
+      "ordinaryScore": 27.128976378577303,
+      "robust": 3.036101256112763,
+      "robustScore": 25.178648916574588
+    },
+    {
+      "seed": 535203449,
+      "kind": "clean",
+      "truth": 3.066016006330028,
+      "ordinary": 3.066682808716707,
+      "ordinaryScore": 29.614981266057896,
+      "robust": 3.066682808716707,
+      "robustScore": 27.748796586687945
+    },
+    {
+      "seed": 3189639210,
+      "kind": "clean",
+      "truth": 3.0976706612505946,
+      "ordinary": 3.0953113553113556,
+      "ordinaryScore": 29.281115507042937,
+      "robust": 3.0953113553113556,
+      "robustScore": 27.423084472019198
+    },
+    {
+      "seed": 1549107675,
+      "kind": "clean",
+      "truth": 3.129325316171162,
+      "ordinary": 3.1291979454760965,
+      "ordinaryScore": 28.258205647480654,
+      "robust": 3.1291979454760965,
+      "robustScore": 26.309132604734863
+    },
+    {
+      "seed": 4203543436,
+      "kind": "clean",
+      "truth": 3.1609799710917286,
+      "ordinary": 3.1597145993413833,
+      "ordinaryScore": 27.129668279197503,
+      "robust": 3.1597145993413833,
+      "robustScore": 25.075764833448012
+    },
+    {
+      "seed": 2563011901,
+      "kind": "clean",
+      "truth": 3.1926346260122953,
+      "ordinary": 3.1926099440834217,
+      "ordinaryScore": 28.022868527891713,
+      "robust": 3.1926099440834217,
+      "robustScore": 26.05244263596576
+    },
+    {
+      "seed": 922480366,
+      "kind": "clean",
+      "truth": 3.2242892809328625,
+      "ordinary": 3.222479280012203,
+      "ordinaryScore": 24.224943455039067,
+      "robust": 3.2251030481909315,
+      "robustScore": 21.8609684908696
+    },
+    {
+      "seed": 3576916127,
+      "kind": "clean",
+      "truth": 3.255943935853429,
+      "ordinary": 3.2565789473684212,
+      "ordinaryScore": 26.688829570425145,
+      "robust": 3.2565789473684212,
+      "robustScore": 24.505028467424758
+    },
+    {
+      "seed": 1936384592,
+      "kind": "clean",
+      "truth": 3.287598590773996,
+      "ordinary": 3.288347699657286,
+      "ordinaryScore": 26.324258166415355,
+      "robust": 3.288347699657286,
+      "robustScore": 24.107645440974082
+    },
+    {
+      "seed": 295853057,
+      "kind": "clean",
+      "truth": 3.3192532456945627,
+      "ordinary": 3.320069204152249,
+      "ordinaryScore": 26.317984146204765,
+      "robust": 3.320069204152249,
+      "robustScore": 24.26074134554785
+    },
+    {
+      "seed": 2950288818,
+      "kind": "clean",
+      "truth": 3.3509079006151294,
+      "ordinary": 3.3502538071065993,
+      "ordinaryScore": 28.431165869465225,
+      "robust": 3.3502538071065993,
+      "robustScore": 26.635165869410976
+    },
+    {
+      "seed": 1309757283,
+      "kind": "clean",
+      "truth": 3.3825625555356966,
+      "ordinary": 3.383169585647159,
+      "ordinaryScore": 25.716426282856624,
+      "robust": 3.383169585647159,
+      "robustScore": 23.53167057953128
+    },
+    {
+      "seed": 3964193044,
+      "kind": "clean",
+      "truth": 3.414217210456263,
+      "ordinary": 3.4123222748815163,
+      "ordinaryScore": 27.694386219439025,
+      "robust": 3.4123222748815163,
+      "robustScore": 25.547868822081224
+    },
+    {
+      "seed": 2323661509,
+      "kind": "clean",
+      "truth": 3.44587186537683,
+      "ordinary": 3.4464751958224547,
+      "ordinaryScore": 28.68171361555357,
+      "robust": 3.4464751958224547,
+      "robustScore": 26.665263973838705
+    },
+    {
+      "seed": 683129974,
+      "kind": "clean",
+      "truth": 3.477526520297397,
+      "ordinary": 3.479789103690685,
+      "ordinaryScore": 27.49019446080957,
+      "robust": 3.479789103690685,
+      "robustScore": 25.46168104431026
+    },
+    {
+      "seed": 3337565735,
+      "kind": "clean",
+      "truth": 3.5091811752179636,
+      "ordinary": 3.509413588792292,
+      "ordinaryScore": 25.71011956018657,
+      "robust": 3.509413588792292,
+      "robustScore": 23.75363913498172
+    },
+    {
+      "seed": 1697034200,
+      "kind": "clean",
+      "truth": 3.5408358301385308,
+      "ordinary": 3.5420393559928445,
+      "ordinaryScore": 26.912181886910975,
+      "robust": 3.5420393559928445,
+      "robustScore": 24.953478292284093
+    },
+    {
+      "seed": 56502665,
+      "kind": "clean",
+      "truth": 3.572490485059097,
+      "ordinary": 3.5711106102439847,
+      "ordinaryScore": 28.10234401782467,
+      "robust": 3.5711106102439847,
+      "robustScore": 26.13556202838243
+    },
+    {
+      "seed": 2710938426,
+      "kind": "clean",
+      "truth": 2.154145139979664,
+      "ordinary": 2.1533442088091355,
+      "ordinaryScore": 33.19017792735235,
+      "robust": 2.1533442088091355,
+      "robustScore": 31.49554166668115
+    },
+    {
+      "seed": 1070406891,
+      "kind": "clean",
+      "truth": 2.185799794900231,
+      "ordinary": 2.184567922512151,
+      "ordinaryScore": 34.39918327823873,
+      "robust": 2.184567922512151,
+      "robustScore": 32.7588426099818
+    },
+    {
+      "seed": 3724842652,
+      "kind": "clean",
+      "truth": 2.217454449820798,
+      "ordinary": 2.2166246851385387,
+      "ordinaryScore": 32.56877231413756,
+      "robust": 2.2166246851385387,
+      "robustScore": 30.965825116932198
+    },
+    {
+      "seed": 2084311117,
+      "kind": "clean",
+      "truth": 2.2491091047413647,
+      "ordinary": 2.2490684552326203,
+      "ordinaryScore": 32.464676285641964,
+      "robust": 2.2490684552326203,
+      "robustScore": 30.777730377266696
+    },
+    {
+      "seed": 443779582,
+      "kind": "clean",
+      "truth": 2.2807637596619315,
+      "ordinary": 2.2797927461139897,
+      "ordinaryScore": 32.24675016845562,
+      "robust": 2.2797927461139897,
+      "robustScore": 30.47921227547212
+    },
+    {
+      "seed": 7,
+      "kind": "single",
+      "truth": 2.4962322177598253,
+      "ordinary": 4.215264383106086,
+      "ordinaryScore": 74.6452125220986,
+      "robust": 2.4948431287643196,
+      "robustScore": 27.27631701405937
+    },
+    {
+      "seed": 2654435768,
+      "kind": "single",
+      "truth": 2.527886872680392,
+      "ordinary": 4.412483464457287,
+      "ordinaryScore": 68.13136456641725,
+      "robust": 2.528284198348426,
+      "robustScore": 29.321865601300434
+    },
+    {
+      "seed": 1013904233,
+      "kind": "single",
+      "truth": 2.5595415276009588,
+      "ordinary": 5.329787234042553,
+      "ordinaryScore": 60.794778057836574,
+      "robust": 2.5576698010412042,
+      "robustScore": 26.60217948395497
+    },
+    {
+      "seed": 3668339994,
+      "kind": "single",
+      "truth": 2.5911961825215255,
+      "ordinary": 4.318671209540034,
+      "ordinaryScore": 74.36894002159553,
+      "robust": 2.5919798781235945,
+      "robustScore": 26.61560245755878
+    },
+    {
+      "seed": 2027808459,
+      "kind": "single",
+      "truth": 2.6228508374420927,
+      "ordinary": 5.025493616683847,
+      "ordinaryScore": 57.25958876908289,
+      "robust": 2.6228738153375,
+      "robustScore": 26.27933594947285
+    },
+    {
+      "seed": 387276924,
+      "kind": "single",
+      "truth": 2.6545054923626594,
+      "ordinary": 5.424657534246577,
+      "ordinaryScore": 56.507302376785965,
+      "robust": 2.655045256453235,
+      "robustScore": 27.875331495312352
+    },
+    {
+      "seed": 3041712685,
+      "kind": "single",
+      "truth": 2.686160147283226,
+      "ordinary": 5.362255689990693,
+      "ordinaryScore": 60.50941924371823,
+      "robust": 2.684193807970861,
+      "robustScore": 27.933220868641314
+    },
+    {
+      "seed": 1401181150,
+      "kind": "single",
+      "truth": 2.717814802203793,
+      "ordinary": 5.213815247818211,
+      "ordinaryScore": 79.0278507108407,
+      "robust": 2.717197288251952,
+      "robustScore": 26.608600600287676
+    },
+    {
+      "seed": 4055616911,
+      "kind": "single",
+      "truth": 2.7494694571243596,
+      "ordinary": 5.420944558521561,
+      "ordinaryScore": 75.07093164678926,
+      "robust": 2.7480916030534353,
+      "robustScore": 27.217570700610707
+    },
+    {
+      "seed": 2415085376,
+      "kind": "single",
+      "truth": 2.7811241120449264,
+      "ordinary": 5.258844045839561,
+      "ordinaryScore": 79.5202274551421,
+      "robust": 2.781159420289855,
+      "robustScore": 27.914144220461743
+    },
+    {
+      "seed": 774553841,
+      "kind": "single",
+      "truth": 2.8127787669654936,
+      "ordinary": 5.4771784232365155,
+      "ordinaryScore": 71.30992989365244,
+      "robust": 2.813499111900533,
+      "robustScore": 26.16362277232389
+    },
+    {
+      "seed": 3428989602,
+      "kind": "single",
+      "truth": 2.8444334218860603,
+      "ordinary": 5.424657534246577,
+      "ordinaryScore": 79.17759963821733,
+      "robust": 2.844827586206897,
+      "robustScore": 26.96528068770299
+    },
+    {
+      "seed": 1788458067,
+      "kind": "single",
+      "truth": 2.876088076806627,
+      "ordinary": 5.4098591549295785,
+      "ordinaryScore": 80.52876980930431,
+      "robust": 2.873045015639875,
+      "robustScore": 27.27595536257517
+    },
+    {
+      "seed": 147926532,
+      "kind": "single",
+      "truth": 2.9077427317271938,
+      "ordinary": 5.369491525423729,
+      "ordinaryScore": 81.21850969713883,
+      "robust": 2.907488986784141,
+      "robustScore": 27.22321494227804
+    },
+    {
+      "seed": 2802362293,
+      "kind": "single",
+      "truth": 2.9393973866477605,
+      "ordinary": 4.1818871659518315,
+      "ordinaryScore": 57.4378215841466,
+      "robust": 2.9391318462180593,
+      "robustScore": 28.47550999800018
+    },
+    {
+      "seed": 1161830758,
+      "kind": "single",
+      "truth": 2.9710520415683277,
+      "ordinary": 4.919254658385093,
+      "ordinaryScore": 57.70263272811712,
+      "robust": 2.970742685671418,
+      "robustScore": 24.807119945075506
+    },
+    {
+      "seed": 3816266519,
+      "kind": "single",
+      "truth": 3.0027066964888944,
+      "ordinary": 5.2695185831878275,
+      "ordinaryScore": 61.09802461098258,
+      "robust": 3.0014918304522853,
+      "robustScore": 25.556470597747204
+    },
+    {
+      "seed": 2175734984,
+      "kind": "single",
+      "truth": 3.034361351409461,
+      "ordinary": 5.308214585079631,
+      "ordinaryScore": 82.20907616628084,
+      "robust": 3.036101256112763,
+      "robustScore": 23.77311083735907
+    },
+    {
+      "seed": 535203449,
+      "kind": "single",
+      "truth": 3.066016006330028,
+      "ordinary": 5.3657854600915105,
+      "ordinaryScore": 81.51430327926595,
+      "robust": 3.066682808716707,
+      "robustScore": 26.318829806584404
+    },
+    {
+      "seed": 3189639210,
+      "kind": "single",
+      "truth": 3.0976706612505946,
+      "ordinary": 4.762643721349665,
+      "ordinaryScore": 54.802488871484435,
+      "robust": 3.0953113553113556,
+      "robustScore": 26.31674154738851
+    },
+    {
+      "seed": 1549107675,
+      "kind": "single",
+      "truth": 3.129325316171162,
+      "ordinary": 5.420944558521561,
+      "ordinaryScore": 76.24168055349645,
+      "robust": 3.1291979454760965,
+      "robustScore": 24.84880247527713
+    },
+    {
+      "seed": 4203543436,
+      "kind": "single",
+      "truth": 3.1609799710917286,
+      "ordinary": 4.6999406263915695,
+      "ordinaryScore": 77.87234443083469,
+      "robust": 3.1597145993413833,
+      "robustScore": 23.736190637053177
+    },
+    {
+      "seed": 2563011901,
+      "kind": "single",
+      "truth": 3.1926346260122953,
+      "ordinary": 5.369524697110904,
+      "ordinaryScore": 61.11734996107179,
+      "robust": 3.1926099440834217,
+      "robustScore": 25.07096275726547
+    },
+    {
+      "seed": 922480366,
+      "kind": "single",
+      "truth": 3.2242892809328625,
+      "ordinary": 5.3731665960152615,
+      "ordinaryScore": 46.775737491677674,
+      "robust": 3.2251030481909315,
+      "robustScore": 21.262634070482555
+    },
+    {
+      "seed": 3576916127,
+      "kind": "single",
+      "truth": 3.255943935853429,
+      "ordinary": 5.311871227364186,
+      "ordinaryScore": 76.77534742836002,
+      "robust": 3.2565789473684212,
+      "robustScore": 23.205410385645575
+    },
+    {
+      "seed": 1936384592,
+      "kind": "single",
+      "truth": 3.287598590773996,
+      "ordinary": 3.288347699657286,
+      "ordinaryScore": 26.324258166415355,
+      "robust": 3.288347699657286,
+      "robustScore": 24.107645440974082
+    },
+    {
+      "seed": 295853057,
+      "kind": "single",
+      "truth": 3.3192532456945627,
+      "ordinary": 5.4923677363399825,
+      "ordinaryScore": 74.78715010664628,
+      "robust": 3.320069204152249,
+      "robustScore": 23.00360106324569
+    },
+    {
+      "seed": 2950288818,
+      "kind": "single",
+      "truth": 3.3509079006151294,
+      "ordinary": 5.159609120521172,
+      "ordinaryScore": 77.50833900317117,
+      "robust": 3.3502538071065993,
+      "robustScore": 25.252307101306915
+    },
+    {
+      "seed": 1309757283,
+      "kind": "single",
+      "truth": 3.3825625555356966,
+      "ordinary": 5.5,
+      "ordinaryScore": 79.1101132044757,
+      "robust": 3.383169585647159,
+      "robustScore": 22.21897246606561
+    },
+    {
+      "seed": 3964193044,
+      "kind": "single",
+      "truth": 3.414217210456263,
+      "ordinary": 4.934579439252337,
+      "ordinaryScore": 73.77668936748695,
+      "robust": 3.4123222748815163,
+      "robustScore": 24.157455294817886
+    },
+    {
+      "seed": 2323661509,
+      "kind": "single",
+      "truth": 3.44587186537683,
+      "ordinary": 5.196850393700789,
+      "ordinaryScore": 77.29858990451696,
+      "robust": 3.4464751958224547,
+      "robustScore": 25.283477759961805
+    },
+    {
+      "seed": 683129974,
+      "kind": "single",
+      "truth": 3.477526520297397,
+      "ordinary": 5.458304617505169,
+      "ordinaryScore": 74.35639540126115,
+      "robust": 3.479789103690685,
+      "robustScore": 24.0841684600082
+    },
+    {
+      "seed": 3337565735,
+      "kind": "single",
+      "truth": 3.5091811752179636,
+      "ordinary": 5.413555992141453,
+      "ordinaryScore": 79.02790753205385,
+      "robust": 3.509413588792292,
+      "robustScore": 22.47007366740425
+    },
+    {
+      "seed": 1697034200,
+      "kind": "single",
+      "truth": 3.5408358301385308,
+      "ordinary": 4.8949320148331275,
+      "ordinaryScore": 79.26269444199288,
+      "robust": 3.5420393559928445,
+      "robustScore": 23.678657663690014
+    },
+    {
+      "seed": 56502665,
+      "kind": "single",
+      "truth": 3.572490485059097,
+      "ordinary": 5.484768498485504,
+      "ordinaryScore": 61.840277405214714,
+      "robust": 3.5711106102439847,
+      "robustScore": 25.16160974932441
+    },
+    {
+      "seed": 2710938426,
+      "kind": "single",
+      "truth": 2.154145139979664,
+      "ordinary": 5.070422535211267,
+      "ordinaryScore": 74.8854866246581,
+      "robust": 2.1533442088091355,
+      "robustScore": 29.78092567015862
+    },
+    {
+      "seed": 1070406891,
+      "kind": "single",
+      "truth": 2.185799794900231,
+      "ordinary": 5.387783728640653,
+      "ordinaryScore": 62.45152117015069,
+      "robust": 2.184567922512151,
+      "robustScore": 31.492447743894616
+    },
+    {
+      "seed": 3724842652,
+      "kind": "single",
+      "truth": 2.217454449820798,
+      "ordinary": 4.697508896797154,
+      "ordinaryScore": 81.67347011115044,
+      "robust": 2.2166246851385387,
+      "robustScore": 29.315008211837082
+    },
+    {
+      "seed": 2084311117,
+      "kind": "single",
+      "truth": 2.2491091047413647,
+      "ordinary": 5.329787234042553,
+      "ordinaryScore": 79.11996324767867,
+      "robust": 2.2490684552326203,
+      "robustScore": 29.156059838686897
+    },
+    {
+      "seed": 443779582,
+      "kind": "single",
+      "truth": 2.2807637596619315,
+      "ordinary": 5.492371705963939,
+      "ordinaryScore": 58.88231933581117,
+      "robust": 2.2797927461139897,
+      "robustScore": 29.265806281973923
+    },
+    {
+      "seed": 7,
+      "kind": "double",
+      "truth": 2.4962322177598253,
+      "ordinary": 5.047909199522103,
+      "ordinaryScore": 133.4890565093179,
+      "robust": 5.047909199522103,
+      "robustScore": 73.50702612788587
+    },
+    {
+      "seed": 2654435768,
+      "kind": "double",
+      "truth": 2.527886872680392,
+      "ordinary": 5.132947274641613,
+      "ordinaryScore": 117.72314912205529,
+      "robust": 5.132947274641613,
+      "robustScore": 55.51027953816296
+    },
+    {
+      "seed": 1013904233,
+      "kind": "double",
+      "truth": 2.5595415276009588,
+      "ordinary": 5.4961841991154285,
+      "ordinaryScore": 128.1620709829779,
+      "robust": 5.4961841991154285,
+      "robustScore": 61.99259408168912
+    },
+    {
+      "seed": 3668339994,
+      "kind": "double",
+      "truth": 2.5911961825215255,
+      "ordinary": 3.748536109303838,
+      "ordinaryScore": 114.62893610966539,
+      "robust": 3.748536109303838,
+      "robustScore": 62.88060879727111
+    },
+    {
+      "seed": 2027808459,
+      "kind": "double",
+      "truth": 2.6228508374420927,
+      "ordinary": 3.7574257425742577,
+      "ordinaryScore": 107.6057343522201,
+      "robust": 3.7574257425742577,
+      "robustScore": 52.81189585725254
+    },
+    {
+      "seed": 387276924,
+      "kind": "double",
+      "truth": 2.6545054923626594,
+      "ordinary": 4.802910855063675,
+      "ordinaryScore": 114.77457189404166,
+      "robust": 4.802910855063675,
+      "robustScore": 54.052729140004296
+    },
+    {
+      "seed": 3041712685,
+      "kind": "double",
+      "truth": 2.686160147283226,
+      "ordinary": 5.057577208522863,
+      "ordinaryScore": 103.4862621258937,
+      "robust": 5.057577208522863,
+      "robustScore": 55.81018856056466
+    },
+    {
+      "seed": 1401181150,
+      "kind": "double",
+      "truth": 2.717814802203793,
+      "ordinary": 4.218987341772151,
+      "ordinaryScore": 110.1831738409572,
+      "robust": 4.232522390054806,
+      "robustScore": 51.63110861251704
+    },
+    {
+      "seed": 4055616911,
+      "kind": "double",
+      "truth": 2.7494694571243596,
+      "ordinary": 4.456949915588069,
+      "ordinaryScore": 129.48345791954458,
+      "robust": 4.456949915588069,
+      "robustScore": 70.87434224263929
+    },
+    {
+      "seed": 2415085376,
+      "kind": "double",
+      "truth": 2.7811241120449264,
+      "ordinary": 5.4733794295592055,
+      "ordinaryScore": 132.03308285048678,
+      "robust": 5.4733794295592055,
+      "robustScore": 72.53099319142417
+    },
+    {
+      "seed": 774553841,
+      "kind": "double",
+      "truth": 2.8127787669654936,
+      "ordinary": 4.264943457189015,
+      "ordinaryScore": 121.61675436614492,
+      "robust": 4.264943457189015,
+      "robustScore": 66.10253550464975
+    },
+    {
+      "seed": 3428989602,
+      "kind": "double",
+      "truth": 2.8444334218860603,
+      "ordinary": 4.219499200852424,
+      "ordinaryScore": 121.33454597988795,
+      "robust": 4.219499200852424,
+      "robustScore": 65.3954236901126
+    },
+    {
+      "seed": 1788458067,
+      "kind": "double",
+      "truth": 2.876088076806627,
+      "ordinary": 3.9702123660965984,
+      "ordinaryScore": 134.84921282917713,
+      "robust": 3.9702123660965984,
+      "robustScore": 75.6758067625987
+    },
+    {
+      "seed": 147926532,
+      "kind": "double",
+      "truth": 2.9077427317271938,
+      "ordinary": 5.173089483997387,
+      "ordinaryScore": 145.42565816577738,
+      "robust": 5.173089483997387,
+      "robustScore": 81.91894145721604
+    },
+    {
+      "seed": 2802362293,
+      "kind": "double",
+      "truth": 2.9393973866477605,
+      "ordinary": 3.665288300271817,
+      "ordinaryScore": 88.69984629283964,
+      "robust": 3.665288300271817,
+      "robustScore": 46.284612634411886
+    },
+    {
+      "seed": 1161830758,
+      "kind": "double",
+      "truth": 2.9710520415683277,
+      "ordinary": 4.306688417618271,
+      "ordinaryScore": 105.47443842345162,
+      "robust": 4.313725490196078,
+      "robustScore": 48.91793473849362
+    },
+    {
+      "seed": 3816266519,
+      "kind": "double",
+      "truth": 3.0027066964888944,
+      "ordinary": 4.620962449872402,
+      "ordinaryScore": 114.551518119922,
+      "robust": 4.626359588291116,
+      "robustScore": 53.45957612004045
+    },
+    {
+      "seed": 2175734984,
+      "kind": "double",
+      "truth": 3.034361351409461,
+      "ordinary": 4.054744525547446,
+      "ordinaryScore": 113.08423753267216,
+      "robust": 4.054744525547446,
+      "robustScore": 60.5010713700015
+    },
+    {
+      "seed": 535203449,
+      "kind": "double",
+      "truth": 3.066016006330028,
+      "ordinary": 5.3657854600915105,
+      "ordinaryScore": 81.51430327926595,
+      "robust": 3.066682808716707,
+      "robustScore": 26.318829806584404
+    },
+    {
+      "seed": 3189639210,
+      "kind": "double",
+      "truth": 3.0976706612505946,
+      "ordinary": 4.419868889043867,
+      "ordinaryScore": 109.8001170147684,
+      "robust": 4.3977864131566164,
+      "robustScore": 51.60313808810982
+    },
+    {
+      "seed": 1549107675,
+      "kind": "double",
+      "truth": 3.129325316171162,
+      "ordinary": 5.025380710659898,
+      "ordinaryScore": 135.2824100514498,
+      "robust": 5.025380710659898,
+      "robustScore": 76.04589043056815
+    },
+    {
+      "seed": 4203543436,
+      "kind": "double",
+      "truth": 3.1609799710917286,
+      "ordinary": 4.601584072082547,
+      "ordinaryScore": 153.71475250331963,
+      "robust": 4.601584072082547,
+      "robustScore": 87.57787569717057
+    },
+    {
+      "seed": 2563011901,
+      "kind": "double",
+      "truth": 3.1926346260122953,
+      "ordinary": 4.838270096953965,
+      "ordinaryScore": 119.81330755056072,
+      "robust": 4.838270096953965,
+      "robustScore": 57.00471757640172
+    },
+    {
+      "seed": 922480366,
+      "kind": "double",
+      "truth": 3.2242892809328625,
+      "ordinary": 3.293483344592839,
+      "ordinaryScore": 70.36906202380192,
+      "robust": 3.293483344592839,
+      "robustScore": 30.436657618728972
+    },
+    {
+      "seed": 3576916127,
+      "kind": "double",
+      "truth": 3.255943935853429,
+      "ordinary": 4.734010759115362,
+      "ordinaryScore": 135.510355314775,
+      "robust": 4.734010759115362,
+      "robustScore": 75.30075990075893
+    },
+    {
+      "seed": 1936384592,
+      "kind": "double",
+      "truth": 3.287598590773996,
+      "ordinary": 5.398721227621482,
+      "ordinaryScore": 77.48965905635629,
+      "robust": 3.288347699657286,
+      "robustScore": 22.847592571408708
+    },
+    {
+      "seed": 295853057,
+      "kind": "double",
+      "truth": 3.3192532456945627,
+      "ordinary": 3.8779546846295156,
+      "ordinaryScore": 106.09691366233055,
+      "robust": 3.8912990045471307,
+      "robustScore": 49.63915785979984
+    },
+    {
+      "seed": 2950288818,
+      "kind": "double",
+      "truth": 3.3509079006151294,
+      "ordinary": 4.623467600700525,
+      "ordinaryScore": 123.91014552724599,
+      "robust": 4.623467600700525,
+      "robustScore": 67.2121959907404
+    },
+    {
+      "seed": 1309757283,
+      "kind": "double",
+      "truth": 3.3825625555356966,
+      "ordinary": 4.210526315789473,
+      "ordinaryScore": 120.54005288105174,
+      "robust": 4.210526315789473,
+      "robustScore": 66.5664391786548
+    },
+    {
+      "seed": 3964193044,
+      "kind": "double",
+      "truth": 3.414217210456263,
+      "ordinary": 3.958020989505248,
+      "ordinaryScore": 119.55663210255614,
+      "robust": 3.958020989505248,
+      "robustScore": 64.58216971993183
+    },
+    {
+      "seed": 2323661509,
+      "kind": "double",
+      "truth": 3.44587186537683,
+      "ordinary": 5.262458471760798,
+      "ordinaryScore": 145.84782541891633,
+      "robust": 5.262458471760798,
+      "robustScore": 82.05935146828564
+    },
+    {
+      "seed": 683129974,
+      "kind": "double",
+      "truth": 3.477526520297397,
+      "ordinary": 4.974874371859296,
+      "ordinaryScore": 103.5072429281385,
+      "robust": 4.974874371859296,
+      "robustScore": 55.8735213312461
+    },
+    {
+      "seed": 3337565735,
+      "kind": "double",
+      "truth": 3.5091811752179636,
+      "ordinary": 4.551928463693169,
+      "ordinaryScore": 129.2498786012705,
+      "robust": 4.551928463693169,
+      "robustScore": 70.8760503879662
+    },
+    {
+      "seed": 1697034200,
+      "kind": "double",
+      "truth": 3.5408358301385308,
+      "ordinary": 4.439461883408072,
+      "ordinaryScore": 125.02568247814091,
+      "robust": 4.439461883408072,
+      "robustScore": 61.92486213582701
+    },
+    {
+      "seed": 56502665,
+      "kind": "double",
+      "truth": 3.572490485059097,
+      "ordinary": 5.028683646750774,
+      "ordinaryScore": 124.8843057200148,
+      "robust": 5.028683646750774,
+      "robustScore": 60.401090854811784
+    },
+    {
+      "seed": 2710938426,
+      "kind": "double",
+      "truth": 2.154145139979664,
+      "ordinary": 4.059456688877499,
+      "ordinaryScore": 137.87122509436955,
+      "robust": 4.059456688877499,
+      "robustScore": 77.70440517167633
+    },
+    {
+      "seed": 1070406891,
+      "kind": "double",
+      "truth": 2.185799794900231,
+      "ordinary": 4.1338790685539095,
+      "ordinaryScore": 111.71475606268784,
+      "robust": 4.1338790685539095,
+      "robustScore": 52.87027025461194
+    },
+    {
+      "seed": 3724842652,
+      "kind": "double",
+      "truth": 2.217454449820798,
+      "ordinary": 4.414715719063546,
+      "ordinaryScore": 114.47132766487857,
+      "robust": 4.414715719063546,
+      "robustScore": 53.22526585483551
+    },
+    {
+      "seed": 2084311117,
+      "kind": "double",
+      "truth": 2.2491091047413647,
+      "ordinary": 4.711657125864248,
+      "ordinaryScore": 125.89530519343191,
+      "robust": 4.711657125864248,
+      "robustScore": 68.0171613917292
+    },
+    {
+      "seed": 443779582,
+      "kind": "double",
+      "truth": 2.2807637596619315,
+      "ordinary": 4.996845425867507,
+      "ordinaryScore": 117.21717465877492,
+      "robust": 4.990548204158789,
+      "robustScore": 56.67261393213458
+    },
+    {
+      "seed": 7,
+      "kind": "noise",
+      "truth": null,
+      "ordinary": 4.014473934249699,
+      "ordinaryScore": 2.462498258616634,
+      "robust": 4.014473934249699,
+      "robustScore": 2.1955661921063494
+    },
+    {
+      "seed": 2654435768,
+      "kind": "noise",
+      "truth": null,
+      "ordinary": 2.0883942399578213,
+      "ordinaryScore": 2.647968540615765,
+      "robust": 1.5596530084902178,
+      "robustScore": 2.2623589396868353
+    },
+    {
+      "seed": 1013904233,
+      "kind": "noise",
+      "truth": null,
+      "ordinary": 2.352592895059208,
+      "ordinaryScore": 2.5645813480335646,
+      "robust": 1.6513327601031815,
+      "robustScore": 2.2616544935263465
+    },
+    {
+      "seed": 3668339994,
+      "kind": "noise",
+      "truth": null,
+      "ordinary": 1.7235457289712004,
+      "ordinaryScore": 2.5764504227443834,
+      "robust": 1.7235457289712004,
+      "robustScore": 2.3088892378091797
+    },
+    {
+      "seed": 2027808459,
+      "kind": "noise",
+      "truth": null,
+      "ordinary": 1.9273332725116321,
+      "ordinaryScore": 3.135130874210532,
+      "robust": 1.9273332725116321,
+      "robustScore": 2.801441939031908
+    },
+    {
+      "seed": 387276924,
+      "kind": "noise",
+      "truth": null,
+      "ordinary": 1.8257261410788381,
+      "ordinaryScore": 2.6078774944543825,
+      "robust": 1.8257261410788381,
+      "robustScore": 2.3938442372278996
+    },
+    {
+      "seed": 3041712685,
+      "kind": "noise",
+      "truth": null,
+      "ordinary": 1.8155814020110579,
+      "ordinaryScore": 2.9501071550070472,
+      "robust": 1.8155814020110579,
+      "robustScore": 2.675414253255662
+    },
+    {
+      "seed": 1401181150,
+      "kind": "noise",
+      "truth": null,
+      "ordinary": 3.3552506093038046,
+      "ordinaryScore": 2.791203294159146,
+      "robust": 3.3552506093038046,
+      "robustScore": 2.2816330433291383
+    },
+    {
+      "seed": 7,
+      "kind": "flat",
+      "truth": null,
+      "ordinary": null,
+      "ordinaryScore": null,
+      "robust": null,
+      "robustScore": null
+    },
+    {
+      "seed": 7,
+      "kind": "artifact",
+      "truth": null,
+      "ordinary": 4.215264383106086,
+      "ordinaryScore": 75.29744037871255,
+      "robust": 3.4111900532859676,
+      "robustScore": 2.2826514724128426
+    },
+    {
+      "seed": 2654435768,
+      "kind": "artifact",
+      "truth": null,
+      "ordinary": 4.412483464457287,
+      "ordinaryScore": 61.27588306747942,
+      "robust": 3.8674864221639096,
+      "robustScore": 1.9053570645456583
+    },
+    {
+      "seed": 1013904233,
+      "kind": "artifact",
+      "truth": null,
+      "ordinary": 5.080280561122244,
+      "ordinaryScore": 60.44234360978644,
+      "robust": 1.6606791918874302,
+      "robustScore": 1.9140396092065208
+    },
+    {
+      "seed": 3668339994,
+      "kind": "artifact",
+      "truth": null,
+      "ordinary": 5.4961841991154285,
+      "ordinaryScore": 73.57897247355386,
+      "robust": 1.7194308038742234,
+      "robustScore": 2.1371754621339143
+    },
+    {
+      "seed": 2027808459,
+      "kind": "artifact",
+      "truth": null,
+      "ordinary": 5.041484368785298,
+      "ordinaryScore": 56.18124265614637,
+      "robust": 3.7449920226910125,
+      "robustScore": 1.886256988211723
+    },
+    {
+      "seed": 387276924,
+      "kind": "artifact",
+      "truth": null,
+      "ordinary": 4.645161290322582,
+      "ordinaryScore": 57.10275611000989,
+      "robust": 1.5447630193095379,
+      "robustScore": 2.1735754111333385
+    },
+    {
+      "seed": 3041712685,
+      "kind": "artifact",
+      "truth": null,
+      "ordinary": 5.362255689990693,
+      "ordinaryScore": 61.102762370502425,
+      "robust": 1.7382950711758416,
+      "robustScore": 2.4266874125425946
+    },
+    {
+      "seed": 1401181150,
+      "kind": "artifact",
+      "truth": null,
+      "ordinary": 5.196701132447071,
+      "ordinaryScore": 77.42128805602741,
+      "robust": 2.931534117211369,
+      "robustScore": 2.903045893832825
+    }
+  ]
+}

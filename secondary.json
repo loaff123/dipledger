@@ -1,0 +1,53 @@
+[
+  {
+    "name": "k4",
+    "n": 1439,
+    "catalogue": 3.21366,
+    "ordinary": {
+      "period": 3.21740614334471,
+      "hit": true
+    },
+    "robust": {
+      "period": 3.215065253967532,
+      "hit": true
+    },
+    "pair": {
+      "period": 3.215065253967532,
+      "hit": true
+    }
+  },
+  {
+    "name": "k6",
+    "n": 1405,
+    "catalogue": 3.234699,
+    "ordinary": {
+      "period": 3.235072065888813,
+      "hit": true
+    },
+    "robust": {
+      "period": 3.235072065888813,
+      "hit": true
+    },
+    "pair": {
+      "period": 3.235072065888813,
+      "hit": true
+    }
+  },
+  {
+    "name": "k7",
+    "n": 1429,
+    "catalogue": 4.885489,
+    "ordinary": {
+      "period": 4.893922613691425,
+      "hit": true
+    },
+    "robust": {
+      "period": 4.893922613691425,
+      "hit": true
+    },
+    "pair": {
+      "period": 4.893922613691425,
+      "hit": true
+    }
+  }
+]

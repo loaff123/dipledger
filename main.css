@@ -1,0 +1,78 @@
+:root{color-scheme:dark;--bg:#101222;--panel:#191c31;--light:#f3f4fd;--soft:#babed7;--teal:#9be5da;--warm:#ffc18e;--line:#373c58}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--light);font:16px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.page{width:92%;max-width:1120px;margin:auto}
+header{background:#16182c;border-bottom:1px solid var(--line)}
+.bar,.brand,.lead,.inputs,.actions,.caption,.keys{display:flex;align-items:center;gap:14px}
+.bar,.lead,.caption{justify-content:space-between}
+.bar{height:70px}
+.brand{font-size:23px;font-weight:720;letter-spacing:-.05em;gap:7px}
+.brand svg{width:40px}
+.lead{margin:32px 0 25px;align-items:end;flex-wrap:wrap}
+.eyebrow{font:600 12px ui-monospace,monospace;letter-spacing:2px;text-transform:uppercase;color:var(--warm)}
+h1,h2,p{margin:0}
+h1{font-size:clamp(32px,4vw,52px);line-height:1.1;letter-spacing:-.05em;margin:10px 0}
+h2{font-size:20px;line-height:1.3;letter-spacing:-.02em}
+p,footer{color:var(--soft)}
+button,select{font:inherit;font-size:15px;font-weight:600;color:var(--light);background:#232640;border:1px solid #686d87;padding:9px 16px;border-radius:8px;min-height:44px;cursor:pointer}
+button:hover,select:hover{background:#303553;border-color:var(--soft)}
+:focus-visible{outline:3px solid #facc87;outline-offset:3px}
+button:disabled{opacity:.58;cursor:default}
+#save{background:var(--teal);border:0;color:#0d262c}
+.inputs{align-items:end;flex-wrap:wrap}
+.inputs label{flex:1}
+.inputs label:first-child{flex:2}
+select{display:block;width:100%;margin-top:5px}
+label,.caption p,.panel p,.keys,footer,caption{font-size:14px;color:var(--soft)}
+#status,#error{margin:12px 0;font-size:14px}
+#error,.warning{color:var(--warm)}
+.scoreboard{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}
+.scoreboard button{text-align:left;border-radius:12px;padding:16px 20px;background:var(--panel);border-color:var(--line)}
+.scoreboard button[aria-pressed=true]{border-color:var(--teal);background:#19303a}
+.scoreboard button[aria-pressed=true] strong{color:var(--teal)}
+.scoreboard button:hover{border-color:#fff}
+strong{display:block;font-size:clamp(24px,3vw,36px);letter-spacing:-.04em;font-weight:620}
+.scoreboard span{display:block;color:var(--soft);font:14px ui-monospace,monospace}
+.figure,.panel{padding:22px 24px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.figure{background:#14172b}
+.caption,.keys,.actions{flex-wrap:wrap}
+.keys{justify-content:center;gap:8px 24px}
+.keys span:before{content:"";display:inline-block;width:9px;height:9px;background:#b2bbef;border-radius:50%;margin-right:7px}
+.keys span:nth-child(2):before{background:var(--teal)}
+.keys span:last-child:before{background:var(--warm)}
+canvas{display:block;width:100%;height:260px}
+#profile{height:180px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.panel{margin:18px 0 0}
+.panel p{margin:10px 0}
+#period{width:100%;height:32px;accent-color:var(--teal);margin:4px 0}
+#day{float:right;color:var(--teal)}
+#change{background:#0f2632;color:var(--teal);padding:10px;border-radius:6px}
+.scroll{max-height:370px;overflow:auto}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:14px;white-space:nowrap}
+th,td{padding:6px 7px;border-bottom:1px solid var(--line)}
+th{color:var(--soft);font-size:13px;position:sticky;top:0;background:#252a43}
+caption{text-align:left;padding-bottom:6px}
+th:first-child,td:first-child{text-align:center}
+input[type=checkbox]{width:20px;height:20px;vertical-align:middle;cursor:pointer;accent-color:var(--warm)}
+tr:has(:checked){background:#3b2a2c;color:var(--warm)}
+details,footer{padding:24px 0}
+details p{max-width:86ch;margin:12px 0}
+summary{cursor:pointer;font-weight:600}
+footer{border-top:1px solid var(--line)}
+a{color:var(--teal)}
+@media(max-width:760px){
+  .two,.scoreboard,.inputs{grid-template-columns:1fr;display:grid;gap:10px}
+  .inputs label,.two>*{min-width:0}
+  .lead{margin:20px 0}
+  .scoreboard button{display:grid;grid-template-columns:1fr auto;align-items:center;gap:3px;padding:9px 13px}
+  .scoreboard button span{grid-column:1/-1;font-size:12px}
+  .scoreboard{margin:14px 0}
+  .figure,.panel{padding:14px}
+  .keys{gap:6px 12px;font-size:12px}
+  .caption{gap:8px}
+  table{font-size:12px}th,td{padding:7px 4px}
+  .two>.panel{margin-top:4px}
+  #curve{height:230px}
+  button,select{max-width:100%}
+}

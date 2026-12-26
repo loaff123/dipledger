@@ -1,0 +1,10 @@
+# Release gates
+- Estimate a recurring dip on real Kepler Q1 photometry of TrES-2 using a fixed 2 h box over 1.5–5.5 days. Both unweighted box least squares and worst single-event deletion must recover the published 2.47063 d within 0.01 d. Report the grid and visits. No inference of planet status.
+- Same samples, trial grid, duration, precision and single CPU thread. On 40 seeded cases with a periodic 5 ppt signal plus an isolated 80 ppt bad visit, require at least 32 deletion recoveries within 0.015 d and more than ordinary scoring. Also test clean, no signal and two-artifact failures. Report losses and abstentions. No universal advantage claimed.
+- At least 500 random trial scores vs an independent direct refit, absolute tolerance 1e-7 ppt. Include malformed input, missing windows, boundaries, deliberate mutant and excessive workload. Cold and warm performance, p95 under 3 s for one real Q1 scan across 20 warm runs. Fail on unexplained mismatches.
+- Offline CLI and bilingual interactive browser with live reanalysis, per-event evidence, import, downloads. Check 1280 and 390 CSS px at /dipledger/, keyboard, accessibility, requests, errors, reload. Clean rebuild required. Verify hosted site separately.
+
+## Follow-up gate after the first experiment
+Pilot results in pilot.json showed only 2/40 successes for the single-removal method with two injected defects. Before evaluating the extension, reserve independent seeds starting at 982451653 with the same stride. Require at least 32/40 recoveries at ±0.015 d for the worst pair on two-defect curves and at least 36/40 for clean signals. Require real pair recovery within 0.01 d, direct refits, mutant rejection and the same 3 s p95 joint budget. Treat this as an internal holdout of the same generator. Report false picks on noise. No retrospective change to pilot results.
+
+Secondary challenge set chosen by catalogue identifier before opening the flux values. Check Kepler-4, -6 and -7 Q1 with the same untuned 2 h grid and 0.01 d tolerance. Include every outcome even if missed. These are exploratory external examples, not population estimates.
