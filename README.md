@@ -1,5 +1,7 @@
 # Dipledger
 
+[Try the interactive transit audit · 打开交互演示](https://loaff123.github.io/dipledger/)
+
 Two bad visits can turn a 2.49623-day signal into a convincing 5.04791-day peak. In the included simulation, excluding either visit alone still favours the wrong period. Scoring every trial by what survives the worst pair recovers 2.49484 days.
 
 Dipledger is an offline lab for examining repeated dips in stellar brightness. Compare three period searches, inspect the phase-folded measurements and refit individual visits. Four real NASA Kepler light curves and separate controlled simulations are included.
