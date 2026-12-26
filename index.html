@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; img-src 'self' data:; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>Dipledger · Transit audit</title>
+<link rel="stylesheet" href="./main.css">
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<header><div class="page bar">
+<div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15" fill="#ffbd85"/><circle cx="25" cy="17" r="12" fill="#16182c"/><circle cx="30" cy="10" r="3" fill="#a7e6e2"/></svg>Dipledger</div>
+<button id="language">简体中文</button>
+</div></header>
+<main class="page">
+<section class="lead">
+<div><div class="eyebrow" data-k="tag"></div><h1 data-k="title"></h1>
+<p data-k="intro"></p></div><button id="save" disabled data-k="save"></button>
+</section>
+<div class="inputs">
+<label><span data-k="source"></span><select id="source"></select></label>
+<label><span data-k="duration"></span><select id="duration"><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<button id="upload" data-k="upload"></button>
+<input id="file" type="file" accept=".csv,text/csv" aria-labelledby="upload" hidden>
+</div>
+<p id="status" role="status"></p><p id="error" role="alert"></p>
+<p id="limit" class="warning" data-k="short" hidden></p>
+<p id="empty" role="status" data-k="none" hidden></p>
+<section id="output" hidden>
+<div class="scoreboard" id="board"></div>
+<div class="figure">
+<div class="caption"><h2 data-k="fold"></h2><p id="summary"></p><button id="extent"></button></div>
+<canvas id="curve" role="img"></canvas>
+<div class="keys"><span data-k="other"></span><span data-k="box"></span><span data-k="held"></span></div>
+</div>
+<div class="two">
+<div>
+<section class="panel">
+<h2 data-k="spectrum"></h2><p data-k="rank"></p>
+<p id="rule"></p><canvas id="profile" role="img"></canvas>
+<label for="period" data-k="inspect"></label><output id="day" for="period"></output>
+<input id="period" type="range" min="0" step="1">
+<button id="peak" data-k="peak"></button>
+</section>
+<section class="panel"><h2 data-k="read"></h2><p id="context"></p><p class="warning" data-k="warning"></p></section>
+</div>
+<section class="panel">
+<h2 data-k="events"></h2><p data-k="pick"></p>
+<p data-k="note"></p><div class="actions"><button id="worst" data-k="worst"></button><button id="clear" data-k="clear"></button></div>
+<p id="change" role="status"></p>
+<div class="scroll" role="region" tabindex="0" aria-labelledby="eventLabel">
+<table><caption id="eventLabel" data-k="table"></caption>
+<thead><tr><th data-k="omit"></th><th data-k="time"></th><th>N</th><th data-k="depth"></th><th data-k="after"></th></tr></thead>
+<tbody id="rows"></tbody></table>
+</div>
+</section>
+</div>
+</section>
+<details><summary data-k="method"></summary>
+<p data-k="how"></p><p data-k="format"></p><a href="./tres.csv" download data-k="example"></a>
+</details>
+<footer><span data-k="credit"></span> · <a href="./DATA.md" data-k="data"></a> · <a href="https://arxiv.org/abs/astro-ph/0609335">O’Donovan et al. (2006)</a></footer>
+</main>
+</body>
+</html>
